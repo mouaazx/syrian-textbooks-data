@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "last_updated": "2026-12-27",
+  "total_books": 215,
+  "base_url": "https://raw.githubusercontent.com/mouaazx/syrian-textbooks-data/main",
+  "books": [
+    {
+      "id": "g01_arabic_s1",
+      "title": "اللغة العربية - الفصل الأول",
+      "stage": "01_compulsory",
+      "grade": "grade_01",
+      "grade_name": "الصف الأول",
+      "branch": "general",
+      "subject": "arabic",
+      "semester": 1,
+      "size_mb": 12.5,
+      "pages": 120,
+      "pdf_url": "https://raw.githubusercontent.com/mouaazx/syrian-textbooks-data/main/pdf/01_compulsory/grade_01/arabic_s1.pdf",
+      "cover_url": "https://raw.githubusercontent.com/mouaazx/syrian-textbooks-data/main/cover/01_compulsory/grade_01/arabic_s1.jpg"
+    },
+    {
+      "id": "g10_sci_physics_s1",
+      "title": "الفيزياء - الفصل الأول",
+      "stage": "03_secondary",
+      "grade": "grade_10_scientific",
+      "grade_name": "الصف العاشر - علمي",
+      "branch": "scientific",
+      "subject": "physics",
+      "semester": 1,
+      "size_mb": 18.2,
+      "pages": 160,
+      "pdf_url": "https://raw.githubusercontent.com/mouaazx/syrian-textbooks-data/main/pdf/03_secondary/grade_10_scientific/physics_s1.pdf",
+      "cover_url": "https://raw.githubusercontent.com/mouaazx/syrian-textbooks-data/main/cover/03_secondary/grade_10_scientific/physics_s1.jpg"
+    }
+  ]
+}
